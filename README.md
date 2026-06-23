@@ -1,2 +1,2 @@
 # etsy-auto-printer
-A lightweight, event-driven Python daemon that utilizes the Etsy API v3 to automatically poll, format, and stream new order packing slips to a local hardware printer.
+A lightweight Python background daemon that interfaces with Etsy Open API v3 to automatically send new incoming order packing slips directly to a local hardware default printer.
